@@ -1,7 +1,3 @@
-#Seed: abcde
-#Password start: 60
-#Password length: 8
-
 def part1():
     lines = open("input.txt").read().splitlines()
     seed,n = list(lines[0].split(": ")[1].strip()),1
@@ -9,7 +5,6 @@ def part1():
     while len(seed) <= (start+length):
         for i in range(n-1+n-1,n-2,-1):
             seed.append(seed[i])
-        #print("Step",n,"".join(seed))
         n+=1
     return "".join(seed[start-1:start-1+length])
 
